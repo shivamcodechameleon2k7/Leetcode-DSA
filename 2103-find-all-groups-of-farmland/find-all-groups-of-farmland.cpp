@@ -61,3 +61,19 @@ public:
         return ans;
     }
 };
+
+/*1. DFS function: Explores all connected farmland cells.
+2. Boundary check: Stops if the cell is outside the matrix or contains 0.
+3. Visited marking: Changes 1 to 0 so we don't visit it again.
+4. Coordinate update: maxR finds the bottom row and maxC finds the right column.
+5. Four directions: Explores Down, Up, Right and Left.
+6. Main function: Starts the actual solution.
+7. Matrix dimensions: m stores rows and n stores columns.
+8. Answer vector: Stores the coordinates of every farmland group.
+9. Nested loops: Visit every matrix cell.
+10. Farmland detection: If land[i][j] == 1, a new group is found.
+11. Initialization: Current cell is initially the bottom-right coordinate too.
+12. DFS call: Finds the complete connected group.
+13. Store coordinates: Saves {topRow, leftCol, bottomRow, rightCol}.
+14. Return: Gives all groups.
+*/
